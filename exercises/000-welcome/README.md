@@ -1,6 +1,6 @@
-# Welcome to Python!
+# Welcome to Master Python!
 
-> 🆕 **This LearnPack is now split into three modules:** [Master Python: Functions and Numbers](https://github.com/4GeeksAcademy/master-python-functions-exercises), [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises), [Master Python: Classes and OOP](https://github.com/4GeeksAcademy/master-python-classes-exercises). We recommend continuing there.
+> 🆕 **We recommend continuing with the three Master Python LearnPacks:** [Master Python: Functions and Refactoring](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md), [Master Python: Collections and Nested Data](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md) and [Master Python: Classes and Data Modeling](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.md).
 
 We are very excited to have you here !! 🎉 😂
 
@@ -8,10 +8,10 @@ This is the last series of exercises in a list of Python interactive tutorials p
 
 If you have not completed them, and you are new to Python, I strongly recommend you start with:
 
-1. [Python for beginners](https://github.com/4GeeksAcademy/python-beginner-programming-exercises).
+1. [Python for Beginners](https://github.com/4GeeksAcademy/python-beginner-programming-exercises/blob/master/README.md)
 
-2. [Practice Functions](https://github.com/4GeeksAcademy/python-functions-programming-exercises).
-  
-3. [Practice Loops and Lists](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises).
+2. [Python Functions](https://github.com/4GeeksAcademy/python-functions-programming-exercises/blob/master/README.md)
+
+3. [Python Lists and Loops](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.md)
 
 Click `Next →` on the top right of these instructions when you are ready to start.

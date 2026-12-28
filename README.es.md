@@ -13,20 +13,22 @@ Todo el tutorial es 👆 interactivo y ✅ calificado automáticamente.
 
 Estos Ejercicios son colaborativos, ¡te necesitamos! Si encuentras algún error o falta de ortografía, por favor contribuye y repórtalo.  
  
-## 🆕 Este LearnPack ahora está dividido en tres módulos
+## 🗺️ Ruta de práctica de Python
 
-Estos ejercicios se reorganizaron, se reescribieron (inglés y español) y se ampliaron con ejercicios nuevos en tres LearnPacks más enfocados. **Te recomendamos usarlos en lugar de este repositorio:**
+> 🆕 **Te recomendamos los tres LearnPacks de Master Python en lugar de este repositorio.** Reutilizan parte de estos ejercicios, reescritos en inglés y español, y agregan otros nuevos.
+
+Los LearnPacks de Python forman una serie. Te recomendamos completarlos en orden:
 
 | # | LearnPack | Qué practicas |
 | - | --------- | ------------- |
 | 1 | [Python para principiantes](https://github.com/4GeeksAcademy/python-beginner-programming-exercises/blob/master/README.es.md) | print, variables, input y operaciones básicas |
 | 2 | [Funciones en Python](https://github.com/4GeeksAcademy/python-functions-programming-exercises/blob/master/README.es.md) | definir y llamar funciones, parámetros y return |
 | 3 | [Listas y bucles en Python](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.es.md) | listas, bucles for/while y patrones de iteración |
-| 4 | [Master Python: Funciones y números](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md) | funciones, operadores aritméticos, el módulo math, condicionales y bucles simples |
-| 5 | [Master Python: Strings y colecciones](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md) | strings, listas, tuplas, diccionarios, sets, comprehensions y ordenamiento |
-| 6 | [Master Python: Clases y POO](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.es.md) | clases, métodos especiales, herencia, propiedades, composición, dataclasses e iteradores |
+| 4 | [Master Python: Funciones y refactorización](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md) | escribir funciones, ámbito, refactorización y módulos |
+| 5 | [Master Python: Colecciones y datos anidados](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md) | listas, cuadrículas, tuplas, sets, diccionarios, comprehensions y datos anidados |
+| 6 | [Master Python: Clases y modelado de datos](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.es.md) | clases, composición, herencia, dataclasses y type hints |
 
-Los pasos 1 a 3 son los requisitos previos; los pasos 4 a 6 reemplazan a este repositorio. Este repositorio sigue disponible para quienes ya lo empezaron.
+Los pasos 1 a 3 son los requisitos previos; los pasos 4 a 6 son la continuación recomendada. Este repositorio sigue disponible para quienes ya lo empezaron.
 
 <!-- hide -->
 
@@ -66,12 +68,12 @@ $ learnpack start
 Cada ejercicio es un pequeño proyecto en Python que contiene los siguientes archivos:
 
 1. **app.py:** representa el archivo de entrada de Python que será ejecutado en el computador.
-2. **README.md:** contiene las instrucciones del ejercicio.
+2. **README.es.md:** contiene las instrucciones del ejercicio.
 3. **test.py:** no tienes que abrir este archivo. Contiene los scripts de pruebas del ejercicio.
 
 > Nota: Estos ejercicios tienen calificación automática. Los tests son muy rígidos y estrictos, mi recomendación es que no prestes demasiada atención a los tests y los uses solo como una sugerencia o podrías frustrarte.
 
-# Colaboradores
+## Colaboradores
  
 Gracias a estas personas maravillosas ([emoji key](https://github.com/kentcdodds/all-contributors#emoji-key)):
 
@@ -79,7 +81,7 @@ Gracias a estas personas maravillosas ([emoji key](https://github.com/kentcdodds
 
 2. [Paolo (plucodev)](https://github.com/plucodev), contribución: (bug reports) 🐛, (programador) 💻, (traducción) 🌎
 
-3. [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo), contribution: (bug reports) 🐛, (translation) 🌎
+3. [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo), contribución: (bug reports) 🐛, (traducción) 🌎
 
 Este proyecto sigue la especificación [all-contributors](https://github.com/kentcdodds/all-contributors). ¡Todas las contribuciones son bienvenidas!
 

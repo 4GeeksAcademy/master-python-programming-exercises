@@ -9,26 +9,28 @@ By [@alesanchezr](https://twitter.com/alesanchezr) and [other contributors](http
 
 *Estas instrucciones [están disponibles en 🇪🇸 español](https://github.com/4GeeksAcademy/master-python-programming-exercises/blob/master/README.es.md) :es:*
 
-After you finish the begginers, functions, and loop series, this series will really prepare you for your next job or any other programming challenge. Practice everything there is to know to build algorithms with Python, from intermediate to hard challenges.
+After you finish the beginners, functions, and loop series, this series will really prepare you for your next job or any other programming challenge. Practice everything there is to know to build algorithms with Python, from intermediate to hard challenges.
 
 The entire tutorial is 👆 interactive and ✅ auto-graded. 
 
 These exercises were built in collaboration, we need you! If you find any bugs or misspellings, please contribute and report them.
 
-## 🆕 This LearnPack is now split into three modules
+## 🗺️ Python practice path
 
-These exercises were reorganized, rewritten (English and Spanish) and extended with new exercises into three focused LearnPacks. **We recommend using them instead of this repository:**
+> 🆕 **We recommend the three Master Python LearnPacks instead of this repository.** They reuse part of these exercises, rewritten in English and Spanish, and add new ones.
+
+The Python LearnPacks form a series. We recommend completing them in order:
 
 | # | LearnPack | What you practice |
 | - | --------- | ----------------- |
 | 1 | [Python for Beginners](https://github.com/4GeeksAcademy/python-beginner-programming-exercises/blob/master/README.md) | print, variables, input and basic operations |
 | 2 | [Python Functions](https://github.com/4GeeksAcademy/python-functions-programming-exercises/blob/master/README.md) | defining and calling functions, parameters and return |
 | 3 | [Python Lists and Loops](https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.md) | lists, for/while loops and iteration patterns |
-| 4 | [Master Python: Functions and Numbers](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md) | functions, arithmetic operators, the math module, conditionals and simple loops |
-| 5 | [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md) | strings, lists, tuples, dictionaries, sets, comprehensions and sorting |
-| 6 | [Master Python: Classes and OOP](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.md) | classes, special methods, inheritance, properties, composition, dataclasses and iterators |
+| 4 | [Master Python: Functions and Refactoring](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md) | writing functions, scope, refactoring and modules |
+| 5 | [Master Python: Collections and Nested Data](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md) | lists, grids, tuples, sets, dictionaries, comprehensions and nested data |
+| 6 | [Master Python: Classes and Data Modeling](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.md) | classes, composition, inheritance, dataclasses and type hints |
 
-Steps 1 to 3 are the prerequisites; steps 4 to 6 replace this repository. This repository remains available for students who already started it.
+Steps 1 to 3 are the prerequisites; steps 4 to 6 are the recommended continuation. This repository remains available for students who already started it.
 
 <!-- hide -->
 
