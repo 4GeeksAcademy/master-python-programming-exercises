@@ -4,4 +4,4 @@ def first_digit(num):
 
 
 # Invoke the function with a positive real number. ex. 34.33
-print(first_digit())
+print(first_digit(2.6))

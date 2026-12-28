@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Write a function `lines()`. Given a string, make the function return all the characters from the string capitalized.
+1. Write a function `lines()`. Given a string, make the function return all the characters of the string in uppercase.
 
 ## 📎 Example input:
 
@@ -18,4 +18,4 @@ HELLO WORLD, PRACTICE MAKES PERFECT
 
 ## 💡 Hint:
 
-+ Google how to capitalize a string in Python.
++ Google how to convert a string to uppercase in Python.

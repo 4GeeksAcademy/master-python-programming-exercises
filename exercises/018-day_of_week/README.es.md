@@ -2,7 +2,7 @@
 
 ## 📝 Instrucciones:
 
-1. Escribe una función `day_of_week()`. Dado un entero `k` en el rango comprendido entre 1 a 365, `day_of_week()` encuentra el número del día de la semana para el k-ésimo día del año si este año el 1 de enero fue jueves.
+1. Escribe una función `day_of_week()`. Dado un entero `k` en el rango comprendido entre 1 y 365, `day_of_week()` devuelve el número del día de la semana para el k-ésimo día del año si este año el 1 de enero fue jueves.
 
 *Los días de la semana se enumeran así:* 
 
@@ -27,6 +27,6 @@ day_of_week(1)
 
 ## 💡 Pistas:
 
-+ Si no sabes por donde comenzar este ejercicio, por favor, revisa la teoría en esta lección: https://snakify.org/lessons/integer_float_numbers/
++ Si no sabes por dónde comenzar este ejercicio, por favor, revisa la teoría en esta lección: https://snakify.org/lessons/integer_float_numbers/
 
 + También puedes intentar paso a paso con trozos de la teoría: https://snakify.org/lessons/integer_float_numbers/steps/1/

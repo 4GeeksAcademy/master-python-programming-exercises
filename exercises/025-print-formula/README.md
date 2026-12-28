@@ -2,10 +2,10 @@
 
 ## 📝 Instructions:
 
-1. Write a function `print_formula()`, with one parameter that calculates and prints the value according to the given formula:
+1. Write a function `print_formula()`, with one parameter, that calculates and returns the value according to the given formula:
 
 ```text
-Q = Square root of (2 * c * d) / h
+Q = Square root of ((2 * c * d) / h)
 ```
 
 *Following are the fixed values of `c` and `h`:*
@@ -28,6 +28,6 @@ print_formula(150)
 
 ## 💡 Hints:
 
-+ If the output received is in decimal form, it should be rounded off to its nearest value (for example, if the output received is 26.0, it should be printed as 26).
++ If the output received is in decimal form, it should be rounded off to its nearest value (for example, if the output received is 26.0, it should be returned as 26).
 
 + Import the `math` module.

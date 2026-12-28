@@ -16,7 +16,7 @@ factorial(8)
 40320
 ```
 
-## 💡 Hint:
+## 💡 Hints:
 
 + If you don't know what a factorial is, you can check it out on this link: https://www.cuemath.com/numbers/factorial/
-+ Every recursive function must have a base case to prevent infinite recursion.
++ You can solve it with a loop or with recursion. If you use recursion, remember that the function needs a base case to stop calling itself.

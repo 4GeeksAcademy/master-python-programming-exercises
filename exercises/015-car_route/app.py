@@ -4,4 +4,4 @@ def car_route(n,m):
 
 
 # Invoke the function with two integers
-print(car_route())
+print(car_route(35, 50))

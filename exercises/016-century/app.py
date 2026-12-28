@@ -4,4 +4,4 @@ def century(year):
 
 
 # Invoke the function with any given year
-print(century())
+print(century(2024))

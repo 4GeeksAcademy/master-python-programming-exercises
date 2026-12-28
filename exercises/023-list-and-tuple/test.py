@@ -1,53 +1,37 @@
+import os
+import runpy
+
 import pytest
 
-@pytest.mark.it('You should create a function named "list_and_tuple"')
-def test_variable_exists(app):
-  try:
-    assert app.list_and_tuple
-  except AttributeError:
-    raise AttributeError('The function "list_and_tuple" should exists')
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
 
-@pytest.mark.it('The function "list_and_tuple" should return two elements')
-def test_function_return_two_elements(app):
-  try:
-    value = app.list_and_tuple()
-    assert isinstance(value, tuple)
-    assert len(value) == 2
-  except AttributeError:
-    raise AttributeError('The function "list_and_tuple" should exists')
 
-@pytest.mark.it('The function "list_and_tuple" should return a list first')
-def test_function_return_a_list(app):
-  try:
-    value = app.list_and_tuple()
-    assert isinstance(value, tuple)
-    assert isinstance(value[0], list)
-  except AttributeError:
-    raise AttributeError('The function "list_and_tuple" should exists')
-  
-@pytest.mark.it('The function "list_and_tuple" should return a tuple second')
-def test_function_return_a_tuple(app):
-  try:
-    value = app.list_and_tuple()
-    assert isinstance(value, tuple)
-    assert isinstance(value[1], tuple)
-  except AttributeError:
-    raise AttributeError('The function "list_and_tuple" should exists')
-  
-@pytest.mark.it('The function "list_and_tuple" should return a list and tuple with the expected values')
-def test_function_return_the_expected_values(app):
-  try:
-    value = app.list_and_tuple(1,2,3,4,5,6)
-    assert value[0]==['1', '2', '3', '4', '5', '6']
-    assert value[1]==('1', '2', '3', '4', '5', '6')
-  except AttributeError:
-    raise AttributeError('The function "list_and_tuple" should exists')
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
 
-@pytest.mark.it('The function "list_and_tuple" should return a list and tuple with the expected values')
-def test_function_return_the_expected_values(app):
-  try:
-    value = app.list_and_tuple(7,8,9,10,11,12)
-    assert value[0]==['7', '8', '9', '10', '11', '12']
-    assert value[1]==('7', '8', '9', '10', '11', '12')
-  except AttributeError:
-    raise AttributeError('The function "list_and_tuple" should exists')
+
+@pytest.mark.it("The function list_and_tuple should exist")
+def test_function_exists():
+    assert callable(run().get("list_and_tuple"))
+
+
+@pytest.mark.it("The function should return a list first and a tuple second")
+def test_return_types():
+    first, second = run()["list_and_tuple"](1, 2)
+    assert isinstance(first, list)
+    assert isinstance(second, tuple)
+
+
+@pytest.mark.it("The list and the tuple should contain the numbers as strings")
+def test_expected_values():
+    first, second = run()["list_and_tuple"](34, 67, 55)
+    assert first == ["34", "67", "55"]
+    assert second == ("34", "67", "55")
+
+
+@pytest.mark.it("The function should accept any number of arguments")
+def test_any_number_of_arguments():
+    first, second = run()["list_and_tuple"](7, 8, 9, 10, 11, 12)
+    assert first == ["7", "8", "9", "10", "11", "12"]
+    assert second == ("7", "8", "9", "10", "11", "12")

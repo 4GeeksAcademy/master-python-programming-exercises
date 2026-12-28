@@ -34,7 +34,7 @@ print(person1)  # Output: Juan, 25 years old, Male
 3. The `__str__` method should return a string representing the information of an instance of the following book in this manner:
 
 ```py
-book1 = ("The Great Gatsby", "F. Scott Fitzgerald", 1925)
+book1 = Book("The Great Gatsby", "F. Scott Fitzgerald", 1925)
 
 print(book1)
 

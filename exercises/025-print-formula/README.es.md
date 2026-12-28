@@ -2,10 +2,10 @@
 
 ## 📝 Instrucciones:
 
-1. Escribe una función llamada `print_formula()`, con un parámetro que calcule e imprima el valor según la fórmula dada.
+1. Escribe una función llamada `print_formula()`, con un parámetro, que calcule y devuelva el valor según la fórmula dada:
 
 ```text
-Q = Square root of (2 * c * d) / h
+Q = Raíz cuadrada de ((2 * c * d) / h)
 ```
 
 *A continuación encontrarás los valores fijos de `c` y `h`:*
@@ -28,6 +28,6 @@ print_formula(150)
 
 ## 💡 Pistas:
 
-+ Si el resultado recibido es un decimal, debería redondearse a su valor más cercano (por ejemplo, si el resultado es 26.0, debiese imprimirse como 26).
++ Si el resultado recibido es un decimal, debería redondearse a su valor más cercano (por ejemplo, si el resultado es 26.0, debería devolverse como 26).
 
 + Importa el módulo `math`.

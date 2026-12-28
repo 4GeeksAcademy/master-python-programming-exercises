@@ -10,4 +10,4 @@
 
 ## 💡 Hint:
 
-+ Use the `__init__` method to construct your parameters.
++ Use the `__init__` method to create the attribute where you will store the string.

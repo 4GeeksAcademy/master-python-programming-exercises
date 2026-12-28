@@ -6,7 +6,7 @@
 
 2. Coloca cada palabra separada por un espacio en un diccionario y cuenta su frecuencia.
 
-3. Ordena el diccionario alfanuméricamente e imprime en la consola cada clave en una nueva línea.
+3. Ordena el diccionario alfanuméricamente e imprime en la consola cada clave con su frecuencia en una nueva línea.
 
 ## 📎 Ejemplo de entrada:
 

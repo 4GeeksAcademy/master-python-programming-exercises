@@ -1,8 +1,8 @@
-# `030` Divisable binary
+# `030` Divisible binary
 
 ## 📝 Instrucciones:
 
-1. Escribe la función `divisible_binary()` que tome una secuencia de números binarios de 4 dígitos separados por comas como entrada y verifique si son divisibles por 5. Imprime los números que son divisibles por 5 en una secuencia separada por comas.
+1. Escribe la función `divisible_binary()` que tome una secuencia de números binarios de 4 dígitos separados por comas como entrada y verifique si son divisibles por 5. Devuelve los números que son divisibles por 5 en una secuencia separada por comas.
 
 ## 📎 Ejemplo de entrada:
 

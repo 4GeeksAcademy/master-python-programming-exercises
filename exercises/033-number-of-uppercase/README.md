@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Write a program `number_of_uppercase()` that accepts a sentence and calculates the number of uppercase and lowercase letters.
+1. Write a function `number_of_uppercase()` that accepts a sentence and returns a string with the number of uppercase and lowercase letters.
 
 ## 📎 Example input:
 
@@ -13,8 +13,7 @@ number_of_uppercase("Hello world!")
 ## 📎 Example output:
 
 ```text
-UPPERCASE 1
-LOWERCASE 9
+UPPERCASE 1 LOWERCASE 9
 ```
 
 ## 💡 Hint:

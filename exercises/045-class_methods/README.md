@@ -1,6 +1,6 @@
 # `045` class methods
 
-A **class method** is a method that is bound to the class and not the instance of the class. It takes the class itself as its first parameter, often named "cls". Class methods are defined using the @classmethod decorator.
+A **class method** is a method that is bound to the class and not the instance of the class. It takes the class itself as its first parameter, often named "cls". Class methods are defined using the `@classmethod` decorator.
 
 The primary characteristic of a class method is that it can access and modify class-level attributes, but it cannot access or modify instance-specific attributes since it doesn't have access to an instance of the class. Class methods are often used for tasks that involve the class itself rather than individual instances.
 
@@ -60,6 +60,6 @@ circle_area = MathOperations.calculate_circle_area(5)
 
 + Remember, to create a class method, use the `@classmethod` decorator above the method definition.
 
-+ Stuck? if you have any questions, reach out to your teachers, classmates, or use the Slack `#public-support-full-stack` channel to clear your doubts.
++ Stuck? If you have any questions, reach out to your teachers or classmates.
 
 + When you finish this exercise, add the `@staticmethod` from the previous exercise to your class and take your time to understand their differences and the reasons behind each one.

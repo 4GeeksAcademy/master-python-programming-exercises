@@ -34,7 +34,7 @@ print(person1)  # Output: Juan, 25 years old, Male
 3. El método `__str__` debe devolver una cadena que represente la información de una instancia del siguiente libro de esta manera:
 
 ```py
-book1 = ("The Great Gatsby", "F. Scott Fitzgerald", 1925)
+book1 = Book("The Great Gatsby", "F. Scott Fitzgerald", 1925)
 
 print(book1)
 

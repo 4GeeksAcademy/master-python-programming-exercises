@@ -10,7 +10,7 @@ def test_math_operations_class_exists():
 
 @pytest.mark.it("The MathOperations class includes the 'add_numbers' static method")
 def test_math_operations_has_add_numbers_static_method():
-    assert hasattr(MathOperations, "add_numbers")
+    assert isinstance(MathOperations.__dict__.get("add_numbers"), staticmethod)
 
 @pytest.mark.it("The 'add_numbers' static method should return the expected sum")
 def test_add_numbers_static_method_returns_expected_sum():

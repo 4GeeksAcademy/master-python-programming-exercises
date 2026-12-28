@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Write a program `computed_value()` to calculate the sum of a+aa+aaa+aaaa, where 'a' is a given digit.
+1. Write a function `computed_value()` to calculate the sum of `a+aa+aaa+aaaa`, where `a` is a given digit. For example, with the digit 9 it would be `9+99+999+9999`.
 
 ## 📎 Example input:
 

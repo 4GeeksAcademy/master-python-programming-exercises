@@ -10,4 +10,4 @@
 
 ## 💡 Pista:
 
-+ Usa el método `__init__` para construir tus parámetros.
++ Usa el método `__init__` para crear el atributo en el que guardarás el string.

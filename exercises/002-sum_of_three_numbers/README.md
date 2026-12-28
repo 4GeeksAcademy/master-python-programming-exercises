@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Taking 3 numbers from the input, print their sum. Every number is given on a separate line.
+1. The program asks the user for 3 numbers, one at a time. Print the sum of the three numbers.
 
 ## 📎 Example input:
 

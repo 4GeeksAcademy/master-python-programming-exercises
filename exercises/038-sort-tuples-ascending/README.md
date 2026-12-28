@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-Write a function `sort_tuples_ascending()` to sort the (`name`, `age`, `score`) tuples by ascending order, where `name`, `age` and `score` are all strings. The sort criteria is:
+Write a function `sort_tuples_ascending()` that receives a list of strings with the format `name,age,score`, converts each one into a tuple and returns the list of tuples in ascending order, where `name`, `age` and `score` are all strings. The sort criteria are:
 
 1. Sort based on name.
 2. Then sort based on age.
@@ -24,6 +24,6 @@ sort_tuples_ascending(['Tom,19,80', 'John,20,90', 'Jony,17,91', 'Jony,17,93', 'J
 
 ## 💡 Hints:
 
-+ We use `itemgetter` to enable multiple sort keys.
++ You can use `itemgetter` to sort by several keys, or remember that Python compares tuples element by element.
 
 + Notice that the output is a list with tuples inside.

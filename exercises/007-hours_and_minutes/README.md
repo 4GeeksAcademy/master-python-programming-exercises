@@ -1,12 +1,12 @@
 # `007` Hours and Minutes
 
-Complete the function `hours_minutes` to transform the given number of seconds into hours and minutes, indicating how much time has passed since then.
+Complete the function `hours_minutes` to transform the given number of seconds into hours and minutes.
 
 ## 📝 Instructions:
 
 1. Complete the function to return the expected result.
 
-2. Perform two calculations based on the input parameter representing seconds. One calculation should determine the time elapsed in hours, while the other should indicate the time in minutes `(hours, minutes)`.
+2. Perform two calculations based on the input parameter representing seconds. One calculation should get the complete hours, while the other should get the remaining minutes `(hours, minutes)`.
 
 ## 📎 Example 1:
 

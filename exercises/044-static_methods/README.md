@@ -57,6 +57,6 @@ sum_of_numbers = MathOperations.add_numbers(10, 15)
 
 ## 💡 Hints:
 
-+ Remember, To create a static method, use the `@staticmethod` decorator above the method definition.
++ Remember, to create a static method, use the `@staticmethod` decorator above the method definition.
 
 + For anything you still don't fully get, we encourage you to always use the tools the internet provides you to search for information and clear most of your doubts (all developers do this, don't worry).

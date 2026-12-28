@@ -4,6 +4,8 @@
 
 1. Dadas dos marcas de tiempo del mismo día: un número de horas, minutos y segundos para ambas marcas de tiempo. El momento de la primera marca de tiempo ocurrió antes del momento de la segunda. Calcula cuántos segundos pasaron entre ellas.
 
+2. Completa la función `two_timestamp()` para que devuelva esa cantidad de segundos.
+
 ## 📎 Ejemplo 1:
 
 ```py

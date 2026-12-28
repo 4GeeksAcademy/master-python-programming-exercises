@@ -7,8 +7,8 @@
 ## 📎 Ejemplo de entrada:
  
 ```py
- digits_sum(123)
- ```
+digits_sum(123)
+```
 
 ## 📎 Ejemplo de salida:
 
@@ -18,6 +18,6 @@
 
 ## 💡 Pistas:
 
-+ Si no sabes por donde comenzar este ejercicio, por favor, revisa la teoría en esta lección: https://snakify.org/lessons/integer_float_numbers/
++ Si no sabes por dónde comenzar este ejercicio, por favor, revisa la teoría en esta lección: https://snakify.org/lessons/integer_float_numbers/
 
 + También puedes intentar paso a paso con trozos de la teoría: https://snakify.org/lessons/integer_float_numbers/steps/1/

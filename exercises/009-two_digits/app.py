@@ -1,4 +1,4 @@
-# Complete the function to return the tens digit and the units digit of any interger
+# Complete the function to return the tens digit and the units digit of any two-digit integer
 def two_digits(number):
   # Your code here
   return None

@@ -1,12 +1,12 @@
 # `007` Hours and minutes
 
-Queremos que con la función `hours_minutes` que hemos previsto para ti, nos digas cuánto tiempo ha pasado en horas y minutos desde entonces con los segundos que se introduzcan como parámetro.
+Completa la función `hours_minutes` para transformar una cantidad de segundos en horas y minutos.
 
 ## 📝 Instrucciones:
 
 1. Completa la función para que retorne el resultado esperado.
 
-2. Realiza dos cálculos con los segundos que se pasan por parámetro en la función para que uno calcule la hora según los segundos que han pasado y el otro para saber los minutos `(horas, minutos)`.
+2. Realiza dos cálculos con los segundos que recibe la función: uno para obtener las horas completas y otro para obtener los minutos restantes `(horas, minutos)`.
 
 ## 📎 Ejemplo 1:
 
@@ -24,4 +24,4 @@ print(output)  # (0, 1)
 
 ## 💡 Pista:
 
-+ Recuerda cuantos segundos hay en una hora (3600) y cuantos segundos en un minuto (60).
++ Recuerda cuántos segundos hay en una hora (3600) y cuántos segundos en un minuto (60).

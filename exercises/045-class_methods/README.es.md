@@ -1,6 +1,6 @@
 # `045` class methods
 
-Un **método de clase** es un método que está vinculado a la clase y no a la instancia de la clase. Toma la clase misma como su primer parámetro, a menudo llamado "cls". Los métodos de clase se definen utilizando el decorador @classmethod.
+Un **método de clase** es un método que está vinculado a la clase y no a la instancia de la clase. Toma la clase misma como su primer parámetro, a menudo llamado "cls". Los métodos de clase se definen utilizando el decorador `@classmethod`.
 
 La característica principal de un método de clase es que puede acceder y modificar atributos a nivel de clase, pero no puede acceder ni modificar atributos específicos de la instancia, ya que no tiene acceso a una instancia de la clase. Los métodos de clase se utilizan a menudo para tareas que involucran a la clase en sí misma en lugar de a instancias individuales.
 
@@ -28,7 +28,7 @@ print(f"Total People: {total_people}")
 
 En este ejemplo:
 
-+ El método de clase `get_total_people` devuelve el número total de personas creadas (instancias de la clase Persona).
++ El método de clase `get_total_people` devuelve el número total de personas creadas (instancias de la clase `Person`).
 
 ## 📝 Instrucciones:
 
@@ -59,6 +59,6 @@ circle_area = MathOperations.calculate_circle_area(5)
 
 + Recuerda, para crear un método de clase, utiliza el decorador `@classmethod` encima de la definición del método.
 
-+ ¿Atascado? Si tienes alguna pregunta, ponte en contacto con tus profesores, compañeros de clase, o utiliza el canal de Slack `#public-support-full-stack` para aclarar tus dudas.
++ ¿Te has quedado sin ideas? Si tienes alguna pregunta, consulta a tus profesores o compañeros de clase.
 
 + Cuando termines con este ejercicio, añade el `@staticmethod` del ejercicio anterior a tu clase y tómate tu tiempo para entender sus diferencias y el porqué de cada uno.
