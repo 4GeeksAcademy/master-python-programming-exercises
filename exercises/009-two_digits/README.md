@@ -18,4 +18,4 @@ two_digits(79)
 
 ## 💡 Hint:
 
-+  Use the operator of integer division `//` to obtain the tens digit and the operator of remainder `%` to obtain the ones digit.
++ Use the operator of integer division `//` to obtain the tens digit and the operator of remainder `%` to obtain the ones digit.

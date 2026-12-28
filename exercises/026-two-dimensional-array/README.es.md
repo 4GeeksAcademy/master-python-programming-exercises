@@ -2,7 +2,7 @@
 
 ## 📝 Instrucciones:
 
-1. Escribe una función llamada `two_dimensional_list()` que tome 2 dígitos (x, y) como entrada y genere una lista bidimensional o matriz.
+1. Escribe una función llamada `two_dimensional_list()` que tome 2 números (filas, columnas) como entrada y genere una lista bidimensional o matriz.
 
 2. El valor del elemento en la fila `i` y columna `j` de la lista debería ser `i*j` (los valores de sus índices).
 

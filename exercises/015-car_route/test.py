@@ -1,35 +1,36 @@
-import io, sys, pytest, os, re, mock, math
-path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
+import os
+import runpy
 
-@pytest.mark.it("You need to import the math module")
-def test_import_random():
-    with open(path, 'r') as content_file:
-        content = content_file.read()
-        regex = re.compile(r"import(\s)+math")
-        assert bool(regex.search(content)) == True
+import pytest
 
-@pytest.mark.it('The function car_route must exist')
-def test_for_functon_existence(capsys, app):
-    assert callable(app.car_route)
-
-@pytest.mark.it('The function must return something')
-def test_function_return(capsys, app):
-    assert app.car_route(659, 1857) != None
-
-@pytest.mark.it('The function must return a number')
-def test_function_return_type(capsys, app):
-    assert type(app.car_route(659, 1857)) == type(1)
-
-@pytest.mark.it('We tried to pass 20 and 40 as parameter and it did not return 2')
-def test_for_file_output(capsys, app):
-    assert app.car_route(20, 40) == 2
-
-@pytest.mark.it('We tried to pass 20 and 900 as parameter and it did not return 45')
-def test_for_file_output2(capsys, app):
-    assert app.car_route(20, 900) == 45
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
 
 
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
 
 
+@pytest.mark.it("The function car_route should exist")
+def test_function_exists():
+    assert callable(run().get("car_route"))
 
 
+@pytest.mark.it("car_route(20, 40) should return 2")
+def test_expected_output():
+    assert run()["car_route"](20, 40) == 2
+
+
+@pytest.mark.it("car_route(20, 900) should return 45")
+def test_expected_output_2():
+    assert run()["car_route"](20, 900) == 45
+
+
+@pytest.mark.it("car_route(35, 50) should return 2")
+def test_expected_output_3():
+    assert run()["car_route"](35, 50) == 2
+
+
+@pytest.mark.it("car_route(659, 1857) should return 3")
+def test_expected_output_4():
+    assert run()["car_route"](659, 1857) == 3

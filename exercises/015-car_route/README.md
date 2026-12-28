@@ -24,7 +24,7 @@ car_route(20, 40)
 
 + You must round up the outcome if you get a float, for example, if it takes you 1.1 days to travel the distance, it must return 2.
 
-+ You may need to import the `math` module for this exercise.
++ The `math` module can be useful for this exercise.
 
 + If you don't know how to start solving this assignment, please review the theory for this lesson: https://snakify.org/lessons/integer_float_numbers/
 

@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Write a function `century()`. Given a year (as a positive integer), `century()` finds the respective number of the century. 
+1. Write a function `century()`. Given a year (as a positive integer), `century()` returns the number of its century.
 
 ## 📎 Example input:
 
@@ -20,7 +20,7 @@ century(2001)
 
 + Note that, for example, the 20th century began with the year 1901.
 
-+ You may need to import the `math` module.
++ The `math` module can be useful for this exercise.
 
 + If you don't know how to start solving this assignment, please review the theory for this lesson: https://snakify.org/lessons/integer_float_numbers/
 

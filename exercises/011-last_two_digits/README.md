@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Complete the `last_two_digits()` function. Given an integer greater than `9`, `last_two_digits()` prints its last two digits.
+1. Complete the `last_two_digits()` function. Given an integer greater than `9`, `last_two_digits()` returns its last two digits.
 
 ## 📎 Example input:
 

@@ -16,6 +16,8 @@ factorial(8)
 40320
 ```
 
-## 💡 Pista:
+## 💡 Pistas:
 
 + Si no sabes qué es un factorial, revisa la información de este link: https://factorial.mx/numero-funcion-factorial
+
++ Puedes resolverlo con un bucle o con recursión. Si usas recursión, recuerda que la función necesita un caso base para dejar de llamarse a sí misma.

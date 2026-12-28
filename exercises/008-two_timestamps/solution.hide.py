@@ -9,5 +9,5 @@ def two_timestamp(hr1, min1, sec1, hr2, min2, sec2):
     
     return final_second - final_first
 
-# Invoke the function and pass two timestamps(6 integers) as its arguments
+# Invoke the function and pass two timestamps (6 integers) as its arguments
 print(two_timestamp(1, 1, 1, 2, 2, 2))

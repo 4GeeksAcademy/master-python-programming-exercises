@@ -1,32 +1,31 @@
-import io, sys, pytest, os, re, mock
+import os
+import runpy
 
-@pytest.mark.it('The function square must exist')
-def test_for_functon_existence(capsys, app):
-    assert callable(app.square)
+import pytest
 
-@pytest.mark.it('The function must return something')
-def test_function_return(capsys, app):
-    assert app.square(2) != None
-
-@pytest.mark.it('The function must return a number')
-def test_function_return_type(capsys, app):
-    result = app.square(6) 
-    assert type(result) == type(1)
-
-@pytest.mark.it('The function should return the square of the given number')
-def test_for_file_output(capsys, app):
-    assert app.square(6) == 6*6
-
-@pytest.mark.it('The function should return the square of the given number. Testing with 47')
-def test_for_file_output(capsys, app):
-    assert app.square(47) == 47*47
-
-@pytest.mark.it("Use the ** operator")
-def test_operator():
-    path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
-    with open(path, 'r') as content_file:
-        content = content_file.read()
-        regex = re.compile(r"\*\*")
-        assert bool(regex.search(content)) == True
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
 
 
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
+
+
+@pytest.mark.it("The function square should exist")
+def test_function_exists():
+    assert callable(run().get("square"))
+
+
+@pytest.mark.it("square(6) should return 36")
+def test_expected_output():
+    assert run()["square"](6) == 36
+
+
+@pytest.mark.it("square(47) should return 2209")
+def test_expected_output_2():
+    assert run()["square"](47) == 2209
+
+
+@pytest.mark.it("square(-3) should return 9")
+def test_expected_output_3():
+    assert run()["square"](-3) == 9

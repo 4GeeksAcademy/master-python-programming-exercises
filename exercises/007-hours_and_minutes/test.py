@@ -1,44 +1,42 @@
-import io, sys, pytest, os, re, mock
+import os
+import runpy
 
-@pytest.mark.it('The function hours_minutes must exist')
-def test_for_functon_existence(capsys, app):
-    assert callable(app.hours_minutes)
-    
-@pytest.mark.it('The function must return something')
-def test_function_return(capsys, app):
-    assert app.hours_minutes(60) != None
+import pytest
 
-@pytest.mark.it('The function must return a tuple')
-def test_function_return_type(capsys, app):
-    result = app.hours_minutes(60)
-    assert type(result) == type((1,2)) 
-    
-@pytest.mark.it('The function must return a tuple with numbers')
-def test_for_file_output(capsys, app):
-    result = app.hours_minutes(60)
-    assert type(result[0]) == type(1) and type(result[1]) == type(1)
-
-@pytest.mark.it('The function hours_minutes must return the correct output for 60 secs')
-def test_for_file_output(capsys, app):
-    assert app.hours_minutes(60) == (0, 1)
-
-@pytest.mark.it('The function hours_minutes must return the correct output for 3900 secs')
-def test_for_file_output(capsys, app):
-    assert app.hours_minutes(3900) == (1, 5)
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
 
 
-@pytest.mark.it('The function hours_minutes must return the correct output for 4500 secs')
-def test_for_file_output(capsys, app):
-    assert app.hours_minutes(4500) == (1, 15)
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
 
 
-@pytest.mark.it('The function hours_minutes must return the correct output for 7320 secs')
-def test_for_file_output(capsys, app):
-    assert app.hours_minutes(7320) == (2, 2)
+@pytest.mark.it("The function hours_minutes should exist")
+def test_function_exists():
+    assert callable(run().get("hours_minutes"))
 
 
+@pytest.mark.it("The function should return a tuple with two integers")
+def test_return_type():
+    result = run()["hours_minutes"](60)
+    assert isinstance(result, tuple) and [type(value) for value in result] == [int, int]
 
 
+@pytest.mark.it("hours_minutes(60) should return (0, 1)")
+def test_expected_output():
+    assert run()["hours_minutes"](60) == (0, 1)
 
 
+@pytest.mark.it("hours_minutes(3900) should return (1, 5)")
+def test_expected_output_2():
+    assert run()["hours_minutes"](3900) == (1, 5)
 
+
+@pytest.mark.it("hours_minutes(4500) should return (1, 15)")
+def test_expected_output_3():
+    assert run()["hours_minutes"](4500) == (1, 15)
+
+
+@pytest.mark.it("hours_minutes(7320) should return (2, 2)")
+def test_expected_output_4():
+    assert run()["hours_minutes"](7320) == (2, 2)

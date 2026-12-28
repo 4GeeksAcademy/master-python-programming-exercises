@@ -6,7 +6,7 @@
 
 2. Put each word separated by a space in a dictionary and count its frequency.
 
-3. Sort the dictionary alphanumerically and print in the console each key in a new line.
+3. Sort the dictionary alphanumerically and print on the console each key with its frequency on a new line.
 
 ## 📎 Example input:
 

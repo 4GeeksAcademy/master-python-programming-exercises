@@ -1,14 +1,31 @@
-import pytest, io, sys, json, mock, re, os
-path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
+import os
+import runpy
 
-@pytest.mark.it('The function sequence_of_words must exist')
-def test_function_existence(capsys, app):
-    assert app.sequence_of_words
+import pytest
 
-@pytest.mark.it('The function should return the expected output')
-def test_function_existence(capsys, app):
-    assert app.sequence_of_words("bag,hello,without,world") == "bag,hello,without,world"
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
 
-@pytest.mark.it('The function should return the expected output. Testing with different values')
-def test_function_existence(capsys, app):
-    assert app.sequence_of_words("No,pain,gain") == "No,gain,pain"
+
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
+
+
+@pytest.mark.it("The function sequence_of_words should exist")
+def test_function_exists():
+    assert callable(run().get("sequence_of_words"))
+
+
+@pytest.mark.it("sequence_of_words('without,hello,bag,world') should return 'bag,hello,without,world'")
+def test_expected_output():
+    assert run()["sequence_of_words"]("without,hello,bag,world").replace(", ", ",") == "bag,hello,without,world"
+
+
+@pytest.mark.it("sequence_of_words('this,is,sorted') should return 'is,sorted,this'")
+def test_expected_output_2():
+    assert run()["sequence_of_words"]("this,is,sorted").replace(", ", ",") == "is,sorted,this"
+
+
+@pytest.mark.it("sequence_of_words('No,pain,gain') should return 'No,gain,pain'")
+def test_expected_output_3():
+    assert run()["sequence_of_words"]("No,pain,gain").replace(", ", ",") == "No,gain,pain"

@@ -1,4 +1,4 @@
-# `012` tens digits
+# `012` tens digit
 
 ## 📝 Instructions:
 

@@ -29,6 +29,6 @@ valid_password("ABd1234@1")
 
 + Lee sobre expresiones regulares en Python.
 
-+ Necesitarás importar el módulo 're' (regular expressions) para poder usar la función `search()`.
++ Necesitarás importar el módulo `re` (regular expressions) para poder usar la función `search()`.
 
-+ Para importarlo, copia y pega lo siguiente al inicio de tu archivo `import re`.
++ Para importarlo, copia y pega lo siguiente al inicio de tu archivo: `import re`.

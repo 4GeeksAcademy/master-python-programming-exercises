@@ -1,10 +1,10 @@
-# `022` Integral
+# `022` Squares dictionary
 
 ## 📝 Instructions:
 
-1. Create a function called `squares_dictionary()`. The function receives a number `n` and should generate a dictionary that contains pairs of the form `(n: n*n)` for each number in the range from 1 to n, inclusive.
+1. Create a function called `squares_dictionary()`. The function receives a number `n` and should return a dictionary that contains pairs of the form `n: n*n` for each number in the range from 1 to n, inclusive.
 
-2. Print the resulting dictionary.
+2. Print the dictionary that the function returns.
 
 ## 📎 Example input:
 

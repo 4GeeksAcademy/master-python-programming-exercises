@@ -29,7 +29,7 @@ print(student1.study(3))
 In this code: 
 
 + The `Student` class has an `__init__` method to initialize the attributes *name*, *age*, and *grade* of the student.
-+ `introduce` is a method that prints a message introducing the student.
++ `introduce` is a method that returns a message introducing the student.
 + `study` is a method that simulates the act of studying and updates the student's grade.
 
 ## 📝 Instructions:

@@ -2,7 +2,7 @@
 
 ## 📝 Instrucciones:
 
-1. Teniendo tres números de entrada, imprime su suma. Cada número va en una línea aparte.
+1. El programa le pide al usuario 3 números, uno por uno. Imprime la suma de los tres números.
 
 ## 📎 Ejemplo de entrada:
 

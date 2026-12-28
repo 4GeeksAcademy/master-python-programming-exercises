@@ -2,7 +2,7 @@
 
 ## 📝 Instrucciones:
 
-1. `N` estudiantes cogen `K` manzanas y las distribuyen entre ellos de manera uniforme. La parte restante (indivisible) permanece en la cesta. ¿Cuántas manzanas recibirá cada estudiante? y ¿Cuántas manzanas quedarán en la cesta? *Esta función lee los números `N` y `K` y debería devolver la respuesta a ambas preguntas.*
+1. `N` estudiantes cogen `K` manzanas y las distribuyen entre ellos de manera uniforme. La parte restante (indivisible) permanece en la cesta. ¿Cuántas manzanas recibirá cada estudiante y cuántas manzanas quedarán en la cesta? *Esta función recibe los números `N` y `K` y debería devolver la respuesta a ambas preguntas.*
 
 ## 📎 Ejemplo de entrada:
 
@@ -18,8 +18,8 @@ apple_sharing(6, 50)
  
 ## 💡 Pistas:
 
-+ Puedes devolver múltiples parámetros: `return a, b`
++ Puedes devolver múltiples valores: `return a, b`
 
-+ Si no sabes por donde partir este ejercicio, por favor, revisa la teoría en esta lección: https://snakify.org/lessons/print_input_numbers/
++ Si no sabes por dónde partir este ejercicio, por favor, revisa la teoría en esta lección: https://snakify.org/lessons/print_input_numbers/
 
 + También puedes intentar paso a paso con trozos de la teoría: https://snakify.org/lessons/print_input_numbers/steps/1/

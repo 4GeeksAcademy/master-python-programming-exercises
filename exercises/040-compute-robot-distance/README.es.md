@@ -8,7 +8,7 @@ Un robot se mueve en un plano comenzando desde el punto de inicio (0,0). El robo
 ["UP 5", "DOWN 3", "LEFT 3", "RIGHT 2"]
 ```
 
-Los números después de la dirección son los pasos. Por favor, escribe un programa llamado `compute_robot_distance()` para calcular la distancia final después de una secuencia de movimientos desde el punto original. Si la distancia es un número decimal, simplemente imprime el entero más cercano.
+Los números después de la dirección son los pasos. Por favor, escribe una función llamada `compute_robot_distance()` que devuelva la distancia final hasta el punto original después de una secuencia de movimientos. Si la distancia es un número decimal, simplemente devuelve el entero más cercano.
 
 ## 📎 Ejemplo de entrada:
 

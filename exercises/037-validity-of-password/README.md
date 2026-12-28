@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-A website requires the users to input a username and password to register. Write a function named `valid_password()` to check the validity of password input by users. Following are the criteria for checking the password:
+A website requires the users to input a username and password to register. Write a function named `valid_password()` to check the validity of password input by users. The following are the criteria for checking the password:
 
 1. At least 1 letter between [a-z]. 
 2. At least 1 number between [0-9]. 
@@ -29,6 +29,6 @@ valid_password("ABd1234@1")
 
 + Read about regular expressions in Python.
 
-+ You will need to import the 're' module (regular expressions) to be able to use the `search()` function.
++ You will need to import the `re` module (regular expressions) to be able to use the `search()` function.
 
 + To import it, copy and paste the following at the beginning of your file: `import re`.

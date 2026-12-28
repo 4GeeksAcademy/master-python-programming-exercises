@@ -1,4 +1,4 @@
-# Complete the function below to print the output as per the example
+# Complete the function below to return the output as per the example
 def hello_name(name):
     # Your code here
     return None

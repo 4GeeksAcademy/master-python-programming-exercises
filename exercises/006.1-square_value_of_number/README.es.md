@@ -18,4 +18,4 @@ square(6)
 
 ## 💡 Pista:
 
-+ Usa el operador `**`.
++ Puedes usar el operador `**`.

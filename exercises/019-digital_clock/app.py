@@ -3,4 +3,4 @@ def digital_clock(n):
   return None
 
 # Invoke the function with any integer (minutes after midnight)
-print(digital_clock())
+print(digital_clock(150))

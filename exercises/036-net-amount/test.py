@@ -13,6 +13,6 @@ def test_output(capsys, app):
 def test_output_2(capsys, app):
     assert app.net_amount("W 300 D 300 W 200 D 300") == 100
 
-@pytest.mark.it('The solution should work with other parameters. Testing with "W 300 D 300 W 200 D 300"')
+@pytest.mark.it('The solution should work with other parameters. Testing with "W 300 D 300 W 200 W 300"')
 def test_output_negative(capsys, app):
     assert app.net_amount("W 300 D 300 W 200 W 300") == -500

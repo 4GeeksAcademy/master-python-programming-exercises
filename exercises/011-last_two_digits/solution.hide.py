@@ -1,4 +1,4 @@
-# Complete the function to print the last two digits of an integer greater than 9
+# Complete the function to return the last two digits of an integer greater than 9
 def last_two_digits(num):
     if num > 9: return int(str(num)[-2:])
     else: return num

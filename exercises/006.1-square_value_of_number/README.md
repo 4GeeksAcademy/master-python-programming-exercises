@@ -18,4 +18,4 @@ square(6)
 
 ## 💡 Hint:
 
-+ Using the `**` operator.
++ You can use the `**` operator.

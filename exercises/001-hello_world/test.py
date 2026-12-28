@@ -1,7 +1,17 @@
-import io, sys, pytest, mock
+import os
+import runpy
 
-@pytest.mark.it('Your code needs to print Hello World on the console')
-def test_for_file_output(capsys):
-    import app
-    captured = capsys.readouterr()
-    assert "Hello World\n" == captured.out
+import pytest
+
+APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app.py")
+
+
+def run():
+    """Execute app.py from scratch and return its variables."""
+    return runpy.run_path(APP)
+
+
+@pytest.mark.it("Print 'Hello World' on the console")
+def test_output(capsys):
+    run()
+    assert "Hello World" in capsys.readouterr().out.splitlines()

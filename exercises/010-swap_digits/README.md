@@ -2,7 +2,7 @@
 
 ## 📝 Instructions:
 
-1. Complete a function named `swap_digits()`. Given a two-digit integer, `swap_digits()` swaps its digits and print the result.
+1. Complete the `swap_digits()` function. Given a two-digit integer, `swap_digits()` swaps its digits and returns the result.
 
 ## 📎 Example input:
 
